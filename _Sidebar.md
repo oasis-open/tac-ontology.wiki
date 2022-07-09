@@ -1,0 +1,1 @@
+[What is a Parti](https://github.com/oasis-open/tac-ontology/wiki/Parti-(Basic-Architectural-Design))
