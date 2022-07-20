@@ -1,1 +1,1 @@
-[What is a Parti](https://github.com/oasis-open/tac-ontology/wiki/Parti-(Basic-Architectural-Design))
+[What is the Threat Actor Context (TAC) Ontology?](https://github.com/oasis-open/tac-ontology/wiki#threat-actor-context-ontology)
