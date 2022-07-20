@@ -1,1 +1,1 @@
-## TAC Ontology Architecture
+## Architecture of TAC ontology
